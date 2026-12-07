@@ -75,6 +75,25 @@ Podcasts, webinars, streams and interviews in, ready-to-post vertical clips out.
 </tr>
 </table>
 
+<table>
+<tr>
+<td width="45%" valign="middle">
+<a href="https://glup-shitto.vercel.app/">
+  <img src="https://glup-shitto.vercel.app/images/share-card.png" alt="Play Glup Shitto, a Star Wars character trivia game" width="100%" />
+</a>
+</td>
+<td width="55%" valign="middle">
+
+### [Glup Shitto](https://glup-shitto.vercel.app/)
+
+**How well do you know the galaxy’s background characters?** Identify them from portraits, homeworlds and story clues. Everyone gets the same Daily Challenge. In Endless, you have three lives to beat your personal best.
+
+**[Play Glup Shitto](https://glup-shitto.vercel.app/)** · [Try today’s challenge](https://glup-shitto.vercel.app/daily)
+
+</td>
+</tr>
+</table>
+
 ---
 
 ## Pluribus research
