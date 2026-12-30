@@ -78,6 +78,30 @@ Podcasts, webinars, streams and interviews in, ready-to-post vertical clips out.
 <table>
 <tr>
 <td width="45%" valign="middle">
+<a href="https://www.miles-away.xyz/">
+  <picture>
+    <source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/JeremySNR/miles-away/main/docs/images/arrival.webp" />
+    <img src="https://raw.githubusercontent.com/JeremySNR/miles-away/main/dist/art/invitation.jpg" alt="Play Miles Away, the daily travel game." width="100%" />
+  </picture>
+</a>
+</td>
+<td width="55%" valign="middle">
+
+### ✈️ [Miles Away](https://github.com/JeremySNR/miles-away)
+
+**Name a Greek island.** Crete earns 200 miles. Nisyros earns 1,000.
+
+I built this daily game for travel agents. Six questions, 30 seconds each. Two small models catch typos and sound-alikes on your device.
+
+**[Play Daily](https://www.miles-away.xyz/)** · [Code](https://github.com/JeremySNR/miles-away)
+
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td width="45%" valign="middle">
 <a href="https://www.glubshitto.xyz/">
   <img src="https://www.glubshitto.xyz/images/share-card.png" alt="Play Glup Shitto, a Star Wars character trivia game" width="100%" />
 </a>
