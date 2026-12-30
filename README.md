@@ -61,15 +61,15 @@ Podcasts, webinars, streams and interviews in, ready-to-post vertical clips out.
 </td>
 <td width="50%" valign="top">
 
-### 🪶 [Quillgon](https://github.com/JeremySNR/quillgon)
+### 🪶 [Quillgon Cloud](https://quillgon-cloud.vercel.app/)
 
-<a href="https://quillgon.vercel.app">
-  <img src="https://raw.githubusercontent.com/JeremySNR/quillgon/HEAD/docs/media/quillgon-teaser.gif" alt="Quillgon: start with one idea" width="100%" />
+<a href="https://quillgon-cloud.vercel.app/">
+  <img src="https://quillgon-cloud.vercel.app/press/quillgon.png" alt="Quillgon — A whole novel. Still your story. Try an AI outline and opening scene free." width="100%" />
 </a>
 
-**A whole novel. Still your story.** A local, open-source writing desk that plans, drafts and revises a full-length novel with AI, with story planning, continuity tracking and reviewed revisions. Every change is a git commit, and it works offline.
+**From one idea to a 20-scene outline.** Build your cast and draft the opening scene for free in your browser. Edit the manuscript and export it to Word or EPUB. Prefer to write offline? The desktop app is open source.
 
-[Site](https://quillgon.vercel.app) · [Releases](https://github.com/JeremySNR/quillgon/releases)
+[Try Quillgon Cloud](https://quillgon-cloud.vercel.app/) · [Desktop on GitHub](https://github.com/JeremySNR/quillgon)
 
 </td>
 </tr>
@@ -89,6 +89,29 @@ Podcasts, webinars, streams and interviews in, ready-to-post vertical clips out.
 **How well do you know the galaxy’s background characters?** Identify them from portraits, homeworlds and story clues. Everyone gets the same Daily Challenge. In Endless, you have three lives to beat your personal best.
 
 **[Play Glup Shitto](https://www.glubshitto.xyz/)** · [Try today’s challenge](https://www.glubshitto.xyz/daily)
+
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 🎮 [Modalore](https://github.com/JeremySNR/Modalore)
+
+**What if gravity were half as strong?** Tweak a game’s rules with sliders or ask Codex to change them. Try the result in your own Luanti world, then share the recipe with a friend.
+
+[Windows preview](https://github.com/JeremySNR/Modalore/releases) · [Getting started](https://github.com/JeremySNR/Modalore/blob/main/docs/GETTING_STARTED.md)
+
+</td>
+<td width="50%" valign="top">
+
+### 🌍 [Brink](https://github.com/JeremySNR/brink)
+
+**Seven powers, twenty swing states and one shared crisis.** Negotiate with friends, then submit your orders in secret. If the crisis reaches ten, everyone loses. Bots fill the empty seats.
+
+[Play Brink](https://www.brinkgame.app) · [Rules and source](https://github.com/JeremySNR/brink)
 
 </td>
 </tr>
